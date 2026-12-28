@@ -2,9 +2,9 @@
 
 Free script for DaVinci Resolve Studio on Mac. It gets a timeline ready for grading: a node tree on every clip, groups, and a look on the groups. You do the grading.
 
-**[Download BRIX Grade 0.3 for Mac](https://github.com/SirBrixian/brix-grade-download/releases/download/v0.3/BRIX_Grade_v0.3_MAC.dmg)**
+**[Download BRIX Grade 0.4 for Mac](https://github.com/SirBrixian/brix-grade-download/releases/download/v0.4/BRIX_Grade_v0.4_MAC.dmg)**
 
-**[Download only the node trees](https://github.com/SirBrixian/brix-grade-download/releases/download/v0.3/BRIX_node_trees.zip)** (two .drx files, for putting on by hand)
+**[Download only the node trees](https://github.com/SirBrixian/brix-grade-download/releases/download/v0.4/BRIX_node_trees.zip)** (two .drx files, for putting on by hand)
 
 The whole grading guide, with nine short films: [brixvisual.dk/workflow/grading](https://brixvisual.dk/workflow/grading)
 
@@ -37,7 +37,7 @@ Change the tree on a clip and press **Save node tree**. It is saved as the next 
 ## Good to know
 
 - The LUT, film look, grain, glow and noise reduction are in the trees, but turned off.
-- The Kodak 2383 LUT asks for Cineon Log. If you turn it on, set Output Gamma in G03 CST_OUT to Cineon Film Log. Set it back to Gamma 2.4 when the LUT is off.
+- The Kodak 2383 LUT is in node G04 of the look. Turn that node on to use it. The LUT asks for Cineon Log, so the node makes that first.
 - Tested with Sony FX5 X-OCN, Sony FX3 and A9 III MP4, and Canon C50 and C300 Mark III.
 - Not tested with cloud projects or long timelines.
 - For files that are not Sony MP4, it can only say Check Input Color Space.
